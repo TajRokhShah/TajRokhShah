@@ -1,3 +1,4 @@
+
 <h1 align="center">Hi, I'm Shahrokh Taj</h1>
 
 <p align="center">
@@ -35,7 +36,9 @@
 
 ## Connect with Me
 
-Feel free to explore my repositories and connect with me.
+<a href="https://www.linkedin.com/in/shahrokhtaj">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
 
 ---
 
